@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "C:\\Users\\nam\\.gradle\\daemon\\8.13\\com.example.app3.app-mergeDebugResources-44:\\layout\\fragment_second.xml",
+        "source": "C:\\Users\\nam\\.gradle\\daemon\\8.13\\com.example.app3.app-main-47:\\layout\\fragment_second.xml"
+    },
+    {
+        "merged": "C:\\Users\\nam\\.gradle\\daemon\\8.13\\com.example.app3.app-mergeDebugResources-44:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\nam\\.gradle\\daemon\\8.13\\com.example.app3.app-main-47:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "com.example.app3.app-mergeDebugResources-44:/layout/content_main.xml",
+        "source": "com.example.app3.app-main-47:/layout/content_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\nam\\.gradle\\daemon\\8.13\\com.example.app3.app-mergeDebugResources-44:\\layout\\content_main.xml",
+        "source": "C:\\Users\\nam\\.gradle\\daemon\\8.13\\com.example.app3.app-main-47:\\layout\\content_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\nam\\.gradle\\daemon\\8.13\\com.example.app3.app-mergeDebugResources-44:\\layout\\fragment_first.xml",
+        "source": "C:\\Users\\nam\\.gradle\\daemon\\8.13\\com.example.app3.app-main-47:\\layout\\fragment_first.xml"
+    }
+]

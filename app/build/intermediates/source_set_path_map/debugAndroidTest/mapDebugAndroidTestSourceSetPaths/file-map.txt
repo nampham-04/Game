@@ -1,0 +1,6 @@
+com.example.app3.test.app-core-1.7.0-0 C:\Users\nam\.gradle\caches\8.13\transforms\43b67b87fe6eacb7ad13d03067c314a8\transformed\core-1.7.0\res
+com.example.app3.test.app-androidTest-1 D:\app3\app\build\generated\res\resValues\androidTest\debug
+com.example.app3.test.app-updated_navigation_xml-2 D:\app3\app\build\generated\updated_navigation_xml\debugAndroidTest
+com.example.app3.test.app-mergeDebugAndroidTestResources-3 D:\app3\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\merged.dir
+com.example.app3.test.app-mergeDebugAndroidTestResources-4 D:\app3\app\build\intermediates\incremental\debugAndroidTest\mergeDebugAndroidTestResources\stripped.dir
+com.example.app3.test.app-debugAndroidTest-5 D:\app3\app\build\intermediates\merged_res\debugAndroidTest\mergeDebugAndroidTestResources
